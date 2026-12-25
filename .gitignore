@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Databases and database sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.restore-tmp
+
+# Backups and encrypted runtime data
+*.backup
+*.backup.*
+*.backup.enc
+*.enc
+backups/
+restore-test/
+
+# Migration and development artifacts
+migration_safety/
+.sqlcipher_pre_integration/
+sqlcipher-final-review.txt
+sentinel/scanner.py.before-cookie-fix
+*.before-*
+*.pre-*
+*.backup.*
+
+# Runtime logs and reports
+sentinel_audit.jsonl
+qa_report.json
+sentinel-report.json
+gitleaks-report.json
+gitleaks-dir-report.json
+
+# Temporary ImageMagick artifacts
+/argparse
+/base64
+/os
+/secrets
+/sqlcipher3
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary dashboard inspection files
+dashboard_script_*.js
+
+# Local recovery snapshots and runtime lock files
+/patch-safety-backup/
+/sentinel_audit.jsonl.lock
+
+# Local editor and patch artifacts
+*.save
+/....
